@@ -4,7 +4,7 @@
 **Catalog status: Preview**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 A resident local AI that separates its inference model from persistent memory, documents, and history.
 
@@ -26,3 +26,10 @@ The website lists Next as Preview. The local technical sheet is dated 17 Septemb
 - [Elyne Corp catalog](https://elynecorp.com/)
 
 This is a documentation showcase, without code or binaries. For an evaluation: [admin@elynecorp.fr](mailto:admin@elynecorp.fr).
+
+## Related resources
+
+- [EIE: local inference engine and published measurements](https://github.com/ELYNE-CORP/EIE)
+- [Elyne Benchmark: protocol, results and limitations](https://github.com/ELYNE-CORP/elyne-benchmark)
+
+The benchmark publishes an instrument and a reference campaign; its results do not qualify every Next version.

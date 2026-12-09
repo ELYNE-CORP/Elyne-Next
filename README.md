@@ -4,7 +4,7 @@
 **Statut affiché au catalogue : Preview**
 
 **Documentation propriétaire — tous droits réservés.** Aucun réemploi hors des fonctions de GitHub n'est autorisé sans l'accord écrit des titulaires des droits. [Notice de droits](NOTICE.md).
-[Carte des produits Elyne Corp](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Carte des produits Elyne Corp](https://github.com/ELYNE-CORP#readme)
 
 Une IA locale résidente qui sépare son modèle d'inférence de sa mémoire, de ses documents et de son histoire persistante.
 
@@ -26,3 +26,10 @@ Le site classe Next en Preview. La fiche technique locale date du 17 septembre 2
 - [Catalogue Elyne Corp](https://elynecorp.fr/)
 
 Ce dépôt est une vitrine documentaire, sans code ni binaire. Pour une évaluation : [admin@elynecorp.fr](mailto:admin@elynecorp.fr).
+
+## Ressources liées
+
+- [EIE : moteur d’inférence local et mesures publiées](https://github.com/ELYNE-CORP/EIE)
+- [Elyne Benchmark : protocole, résultats et limites](https://github.com/ELYNE-CORP/elyne-benchmark)
+
+Le benchmark publie un instrument et une campagne de référence ; ses résultats ne qualifient pas chaque version de Next.
